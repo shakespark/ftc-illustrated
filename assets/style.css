@@ -154,7 +154,7 @@ details.check p { margin: 8px 0 2px; color: var(--muted); }
 .hero { display: grid; grid-template-columns: 1fr 220px; gap: 24px; align-items: center; margin: 8px 0 8px; }
 .hero h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.2; margin: 0 0 8px; }
 .hero .en { font-family: var(--serif); color: var(--muted); font-size: 18px; margin: 0 0 12px; }
-.hero img { width: 100%; border-radius: var(--radius); border: 1px solid var(--border); display: block; }
+.hero img { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); display: block; }
 @media (max-width: 600px) { .hero { grid-template-columns: 1fr; } .hero img { max-width: 240px; } }
 .toc { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 8px; }
 .toc a { display: grid; grid-template-columns: 54px 1fr auto; gap: 4px 12px; align-items: center; padding: 10px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); color: var(--fg); }
